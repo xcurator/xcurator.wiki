@@ -25,4 +25,16 @@ WHERE {
 The entities are `owl:Class` elements and the attributes are `owl:DatatypeProperty` elements. 
 For exploring the owl files we are using [Protege](http://protege.stanford.edu/) editor.
 
-
+Copy the entities and attributes to two separate files. Each entity and attribute should be in one line. Use these files for evaluation using `-eval` switch. 
+ 
+Example `attr.txt`:
+```
+toxicity
+substructures
+pharmaceutical
+inchikey
+smiles
+molecular-weight
+source
+...
+```
